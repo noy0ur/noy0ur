@@ -1,86 +1,57 @@
-👋 Hi, I'm Sameer Shaik
+# Hi, I'm Sameer Shaik 👋
 
-Python Developer | Data Analytics | Machine Learning
+**B.Tech Computer Science & Engineering graduate | Python, SQL, web development and applied machine learning**
 
-I build practical applications and explore how technology can solve real-world problems.
+I am building practical software projects while developing my skills in programming, data analysis, and web development. I use AI development tools extensively to explore ideas, build prototypes, document them and learn how to review and maintain the resulting code.
 
-I'm passionate about Python development, data analytics, machine learning, and continuous learning.
+## Technical areas I am developing
 
-- 💻 Interested in Python and Software Development
-- 📊 Exploring Data Analytics and Machine Learning
-- 🤖 Learning AI and modern development tools
-- 🚀 Building practical projects and improving my skills
-- 📍 India
-- 📧 Email: shameershaik1499@gmail.com
+| Area | Tools and technologies |
+|---|---|
+| Programming and databases | Python, SQL, SQLite |
+| Data analysis | Pandas, NumPy, Plotly |
+| Applied machine learning | scikit-learn, TensorFlow |
+| Web development | HTML, CSS, JavaScript, Streamlit |
+| Development workflow | Git, GitHub, Jupyter, AI-assisted development |
 
----
+## Selected software and data projects
 
-🛠️ Technical Skills
+| Project | Description |
+|---|---|
+| [Skin Lesion Classification](https://github.com/noy0ur/skin-lesion-classification) | Deep-learning image classification experiment using HAM10000. Educational project, not a clinical diagnostic tool. |
+| [COBOL Lab — Online Compiler](https://github.com/noy0ur/Cobol-Online-Complier-lite-) | Browser-based COBOL editor and self-hosted Python/Flask and GnuCOBOL compiler project. |
+| [Air Quality Data Explorer](https://github.com/noy0ur/air-quality-data-explorer) | Streamlit data dashboard with CSV upload, filtering, data quality checks and visualisation. Included sample data is synthetic. |
+| [College FAQ Chatbot](https://github.com/noy0ur/college-faq-chatbot) | Local FAQ matching with TF-IDF, cosine similarity and a fallback for weak matches. |
+| [Personal Finance Tracker](https://github.com/noy0ur/personal-finance-tracker) | Streamlit dashboard for tracking and visualising income, expenses and budgets. |
+| [Job Tracker & Resume Analyzer](https://github.com/noy0ur/job-tracker-resume-analyzer) | SQLite-backed application tracking and explainable resume keyword matching, not an ATS score. |
+| [Customer Churn Prediction](https://github.com/noy0ur/customer_churn_prediction.ipynb) | A notebook workflow for exploratory analysis, model comparison and evaluation; performance depends on running the dataset and validating the methodology. |
 
-Category| Technologies
-Programming| Python, SQL
-Data Analysis| Pandas, NumPy
-Machine Learning| Scikit-learn, TensorFlow
-Web Development| HTML, CSS, JavaScript
-Frameworks| Streamlit
-Tools| Git, GitHub, Jupyter Notebook, SQLite
+## Live business prototypes
 
----
+I am also exploring six small online product ideas. These are **AI-assisted, publicly deployed prototypes**, not established revenue-generating businesses. I use ChatGPT heavily for ideation, implementation, deployment and operational assistance; I do not claim sole authorship of every line of code. I am working toward stronger testing, code understanding, genuine user validation and reliable operations.
 
-🚀 Featured Projects
+| Project | What it does | Links |
+|---|---|---|
+| **Bakery Profit Toolkit (BakeMargin storefront)** | Recipe costing, price and margin calculations; manual toolkit orders. | [Live demo](https://bakemargin-storefront.onrender.com) · [Source](https://github.com/noy0ur/bakemargin-storefront) · [Case study](business-projects/bakery-profit-toolkit.md) |
+| **Shaadi Squares** | Free browser wedding bingo and printable hosting materials. | [Live demo](https://shaadi-squares-play.nimbleamity128.chatgpt.site) · [Case study](business-projects/shaadi-squares.md) |
+| **GullyBid** | Local cricket player auction organiser using virtual points. | [Live demo](https://gullybid-room.nimbleamity128.chatgpt.site) · [Case study](business-projects/gullybid.md) |
+| **SheetMint** | Printable arithmetic worksheets and answer keys. | [Live demo](https://sheetmint-maths.nimbleamity128.chatgpt.site) · [Case study](business-projects/sheetmint.md) |
+| **MenuPress** | Daily menu poster maker for tiffin and home-kitchen businesses. | [Live demo](https://menupress-india.nimbleamity128.chatgpt.site) · [Case study](business-projects/menupress.md) |
+| **SquadPoster** | Cricket match announcement and fixture image generator. | [Live demo](https://squadposter.nimbleamity128.chatgpt.site) · [Case study](business-projects/squadposter.md) |
 
-🧠 Skin Lesion Classification
+[Explore all six case studies and their limitations](business-projects/README.md). The five ChatGPT Sites projects are documented with live links; their full source code is not mirrored in this profile repository.
 
-Seven-class image classification project using the HAM10000 dataset.
+## GitHub activity
 
-"View Project" (https://github.com/noy0ur/skin-lesion-classification)
+[View my repositories](https://github.com/noy0ur?tab=repositories)
 
-📊 Air Quality Data Explorer
+![GitHub activity](https://github-readme-stats.vercel.app/api?username=noy0ur&show_icons=true&theme=github_dark&hide_border=true)
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=noy0ur&layout=compact&theme=github_dark&hide_border=true)
 
-Interactive dashboard for exploring and visualizing air-quality data.
+## Connect
 
-"View Project" (https://github.com/noy0ur/air-quality-data-explorer)
+- [LinkedIn](https://www.linkedin.com/in/shaik-sameer-267aaa437/)
+- [GitHub](https://github.com/noy0ur)
+- [Email](mailto:shameershaik1499@gmail.com)
 
-🤖 College FAQ Chatbot
-
-A retrieval-based chatbot that answers college-related questions.
-
-"View Project" (https://github.com/noy0ur/college-faq-chatbot)
-
-💰 Personal Finance Tracker
-
-A dashboard for tracking income, expenses, and budgets.
-
-"View Project" (https://github.com/noy0ur/personal-finance-tracker)
-
-💼 Job Tracker & Resume Analyzer
-
-An application for organizing job applications and comparing resume keywords.
-
-"View Project" (https://github.com/noy0ur/job-tracker-resume-analyzer)
-
-📈 Customer Churn Prediction
-
-Machine learning workflow for customer churn analysis and prediction.
-
-"View Project" (https://github.com/noy0ur/customer_churn_prediction.ipynb)
-
----
-
-📊 GitHub Statistics
-
-"GitHub Stats" (https://github-readme-stats.vercel.app/api?username=noy0ur&show_icons=true&theme=github_dark&hide_border=true)
-
-"Top Languages" (https://github-readme-stats.vercel.app/api/top-langs/?username=noy0ur&layout=compact&theme=github_dark&hide_border=true)
-
----
-
-🤝 Connect With Me
-
-- 💼 "LinkedIn" (https://www.linkedin.com/in/shaik-sameer-267aaa437/)
-- 💻 "GitHub" (https://github.com/noy0ur)
-- 📧 "Email" (mailto:shameershaik1499@gmail.com)
-
----
-
-Building. Learning. Improving. One project at a time. 🚀
+*Building, learning and improving one project at a time.*
