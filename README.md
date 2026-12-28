@@ -28,7 +28,7 @@ I am building practical software projects while developing my skills in programm
 
 ## Live business prototypes
 
-I am also exploring six small online product ideas. These are **AI-assisted, publicly deployed prototypes**, not established revenue-generating businesses. I use ChatGPT heavily for ideation, implementation, deployment and operational assistance; I do not claim sole authorship of every line of code. I am working toward stronger testing, code understanding, genuine user validation and reliable operations.
+I am also exploring seven small online product ideas. These are **AI-assisted, publicly deployed prototypes**, not established revenue-generating businesses. I use ChatGPT heavily for ideation, implementation, deployment and operational assistance; I do not claim sole authorship of every line of code. I am working toward stronger testing, code understanding, genuine user validation and reliable operations.
 
 | Project | What it does | Links |
 |---|---|---|
@@ -38,8 +38,9 @@ I am also exploring six small online product ideas. These are **AI-assisted, pub
 | **SheetMint** | Printable arithmetic worksheets and answer keys. | [Live demo](https://sheetmint-maths.nimbleamity128.chatgpt.site) · [Case study](business-projects/sheetmint.md) |
 | **MenuPress** | Daily menu poster maker for tiffin and home-kitchen businesses. | [Live demo](https://menupress-india.nimbleamity128.chatgpt.site) · [Case study](business-projects/menupress.md) |
 | **SquadPoster** | Cricket match announcement and fixture image generator. | [Live demo](https://squadposter.nimbleamity128.chatgpt.site) · [Case study](business-projects/squadposter.md) |
+| **Daypetal** | Printable botanical 2027 calendars and reusable planner pages in three colour editions. | [Live demo](https://daypetal.nimbleamity128.chatgpt.site) · [Case study](business-projects/daypetal.md) |
 
-[Explore all six case studies and their limitations](business-projects/README.md). The five ChatGPT Sites projects are documented with live links; their full source code is not mirrored in this profile repository.
+[Explore all seven case studies and their limitations](business-projects/README.md). The six ChatGPT Sites projects are documented with live links; their full source code is not mirrored in this profile repository.
 
 ## GitHub activity
 

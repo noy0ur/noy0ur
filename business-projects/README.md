@@ -1,6 +1,6 @@
 # AI-assisted business prototypes
 
-I am a B.Tech CSE graduate exploring small online products through a practical, AI-assisted build-and-launch workflow. These six experiments are publicly deployed web tools, not claims of established businesses, professional engineering employment or proven revenue.
+I am a B.Tech CSE graduate exploring small online products through a practical, AI-assisted build-and-launch workflow. These seven experiments are publicly deployed web tools, not claims of established businesses, professional engineering employment or proven revenue.
 
 I direct the experiments and use ChatGPT extensively for ideation, implementation, documentation, deployment and operational assistance. I am learning to understand, test and maintain the resulting software. I do not claim to have personally authored every line of the code.
 
@@ -12,13 +12,14 @@ I direct the experiments and use ChatGPT extensively for ideation, implementatio
 | SheetMint | Parents and tutors | [Make worksheets](https://sheetmint-maths.nimbleamity128.chatgpt.site) | [Read](sheetmint.md) |
 | MenuPress | Tiffin services and home kitchens | [Make a menu poster](https://menupress-india.nimbleamity128.chatgpt.site) | [Read](menupress.md) |
 | SquadPoster | Cricket teams and organisers | [Make a match poster](https://squadposter.nimbleamity128.chatgpt.site) | [Read](squadposter.md) |
+| Daypetal | Calendar and planner users | [Browse planner](https://daypetal.nimbleamity128.chatgpt.site) | [Read](daypetal.md) |
 
 ## Honest status
 
-- **Deployment:** working public prototypes as of 25 December 2026.
+- **Deployment:** working public prototypes as of 28 December 2026.
 - **Monetisation:** optional contributions or manual digital-product orders; no automatic payment verification is represented.
 - **Validation:** early-stage experiments. No confirmed user adoption, revenue, security audit or production readiness is claimed.
-- **Source availability:** the Bakery Profit Toolkit storefront has a GitHub source repository. The five other live apps are hosted through ChatGPT Sites; this portfolio documents their features and limitations, rather than pretending that it contains their full source code.
+- **Source availability:** the Bakery Profit Toolkit storefront has a GitHub source repository. The six other live apps are hosted through ChatGPT Sites; this portfolio documents their features and limitations, rather than pretending that it contains their full source code.
 
 ## What I want to learn next
 
